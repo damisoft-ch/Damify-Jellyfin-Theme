@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="https://damisoft.ch/wp-content/uploads/2026/12/facebook-damisoft-damify-original-2027.jpg" alt="Damify Jellyfin CSS Theme by Damisoft Groupe" width="100%">
 </p>
@@ -14,6 +13,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Jellyfin-CSS%20Theme-9458ff?style=for-the-badge">
   <img src="https://img.shields.io/badge/Damisoft-Since%201999-0088ff?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Jellyfin-10.11.6-00a4dc?style=for-the-badge">
   <img src="https://img.shields.io/badge/Download-Free-2ea44f?style=for-the-badge">
   <img src="https://img.shields.io/badge/Technology-CSS3-1572B6?style=for-the-badge">
 </p>
@@ -45,6 +45,7 @@ or its core functionality.
 - Custom media library icons
 - Redesigned media detail pages
 - Centralized CSS resources
+- Easy installation
 - Free to use
 
 ---
@@ -78,31 +79,107 @@ cinematic appearance.
   <img src="https://damisoft.ch/wp-content/uploads/2026/12/Damify-Detailansicht-Serien-Skin-Theme-Jellyfin-original-2027.jpg" alt="Damify Jellyfin Media Details" width="100%">
 </p>
 
-The screenshots are illustrative design previews.
+These screenshots are illustrative design previews.
 Movie covers and media artwork have been replaced
 with AI-generated demonstration graphics.
 
 ---
 
-## Installation
+## Download Damify
 
-Installing Damify is simple.
+Download the Damify CSS configuration file directly
+from this GitHub repository.
 
-No additional software or plugins are required.
+<p align="center">
+  <a href="https://raw.githubusercontent.com/damisoft-ch/Damify-Jellyfin-Theme/main/damify-jellyfin-theme.css">
+    <img src="https://img.shields.io/badge/GET%20DAMIFY-CSS%20THEME-9458ff?style=for-the-badge&logo=github">
+  </a>
+</p>
+
+- [CSS Configuration File](https://github.com/damisoft-ch/Damify-Jellyfin-Theme/blob/main/damify-jellyfin-theme.css)
+- [GitHub Releases](https://github.com/damisoft-ch/Damify-Jellyfin-Theme/releases)
+
+---
+
+## Installation Guide
+
+Installing Damify takes only a few minutes.
+
+No additional software or Jellyfin plugins are required.
+
+### Step 1 – Download the CSS File
+
+Download the following file from this repository:
+
+`damify-jellyfin-theme.css`
+
+Open the downloaded file with a text editor such as
+Notepad, Notepad++, Kate or Visual Studio Code.
+
+### Step 2 – Open the Jellyfin Dashboard
 
 1. Open your Jellyfin web interface.
 2. Sign in with your administrator account.
 3. Open the administration Dashboard.
-4. Locate the Custom CSS field in your server settings.
-5. Copy the CSS code below.
-6. Paste the code into the Custom CSS field.
-7. Save your settings.
-8. Refresh your browser.
+4. Locate the Server section in the left sidebar.
+5. Select Branding.
 
-The location of the Custom CSS field may vary depending
-on your Jellyfin version.
+### Step 3 – Open Custom CSS Code
 
-### CSS Installation Code
+On the Branding page, scroll down until you find
+the Custom CSS Code text field.
+
+Navigation:
+
+**Jellyfin → Administration → Dashboard → Branding → Custom CSS Code**
+
+German interface:
+
+**Jellyfin → Administration → Übersicht → Branding → Benutzerdefinierter CSS-Code**
+
+### Step 4 – Insert the Damify CSS Code
+
+Before making changes, save a copy of any existing
+custom CSS configuration.
+
+Open the downloaded CSS file in your text editor.
+
+- Press CTRL + A to select the entire CSS code.
+- Press CTRL + C to copy the code.
+- Switch back to your Jellyfin Branding page.
+- Click inside the Custom CSS Code field.
+- Paste the code using CTRL + V.
+
+### Alternative – Drag and Drop
+
+If your browser and text editor support text drag and drop,
+you can select the entire CSS code in your text editor
+and drag the selected text into the Jellyfin Custom CSS field.
+
+Make sure the complete CSS code appears inside the field.
+
+Dragging the CSS file itself into the field is not
+supported by all browsers.
+
+If drag and drop does not work, simply use copy and paste.
+
+### Step 5 – Save and Refresh
+
+1. Scroll down to the bottom of the Branding page.
+2. Click Save.
+3. Return to your Jellyfin home screen.
+4. Refresh your browser using CTRL + F5.
+
+Your Damify theme should now be active.
+
+A Jellyfin server restart is normally not required.
+
+---
+
+## Quick Installation
+
+Alternatively, copy the complete CSS code below
+directly into the Jellyfin Custom CSS field.
 
 ```css
 @import url('https://damify.damisoft.ch/css/damify.css');
@@ -133,16 +210,26 @@ on your Jellyfin version.
 }
 ```
 
+Keep the @import statement at the beginning of
+your custom CSS configuration.
+
 ---
 
-## Download
+## Personal Installation
 
-Download the Damify CSS configuration file directly
-from this repository.
+If you do not want to apply Damify to all users,
+Jellyfin also supports individual CSS customization.
 
-[Download Damify CSS Theme](https://raw.githubusercontent.com/damisoft-ch/Damify-Jellyfin-Theme/main/damify-jellyfin-theme.css)
+1. Open your Jellyfin user settings.
+2. Select Display.
+3. Locate the Custom CSS Code field.
+4. Disable server-provided custom CSS if necessary
+   to avoid conflicts with another theme.
+5. Insert the Damify CSS code.
+6. Save and refresh your browser.
 
-[GitHub Releases](https://github.com/damisoft-ch/Damify-Jellyfin-Theme/releases)
+This option applies the theme to your personal
+Jellyfin user interface instead of the entire server.
 
 ---
 
@@ -174,8 +261,7 @@ your own image by changing the following CSS variable:
 
 ### Change the Accent Color
 
-You can customize the accent color by changing
-the hue value.
+Customize the accent color by changing the hue value.
 
 | Color | Hue |
 |---|---|
@@ -186,6 +272,15 @@ the hue value.
 | Green | 120 |
 | Orange | 30 |
 | Red | 0 |
+
+### Change Media Cover Roundings
+
+```css
+--rounding-media: 12px;
+```
+
+Increase the value for more rounded media covers
+or set it to 0px for square corners.
 
 ---
 
@@ -202,9 +297,18 @@ your personal Jellyfin media categories.
 - Music Videos
 
 The library images can be added manually to your
-Jellyfin media libraries.
+existing Jellyfin media libraries.
 
-A separate library icon package is planned.
+### How to Change Library Images
+
+1. Open your Jellyfin home screen.
+2. Select the menu of your media library.
+3. Select Edit Images.
+4. Upload your preferred library image.
+5. Save your changes.
+
+A separate Damify library icon package is planned
+for publication on GitHub.
 
 ---
 
@@ -213,12 +317,19 @@ A separate library icon package is planned.
 Damify uses centrally hosted CSS resources and images
 provided by Damisoft Groupe.
 
-Main CSS directory:
+Main stylesheet:
+
+https://damify.damisoft.ch/css/damify.css
+
+CSS resource directory:
 
 https://damify.damisoft.ch/css/
 
+The configuration file imports additional CSS resources
+from the Damisoft web server.
+
 An active internet connection and access to the Damisoft
-server are required to load the external resources.
+server are required on client devices to load these resources.
 
 Updates to the centrally hosted CSS files may automatically
 affect existing Damify installations.
@@ -229,11 +340,39 @@ affect existing Damify installations.
 
 Damify is designed for the Jellyfin web interface.
 
+Development environment:
+
+- Jellyfin Server: 10.11.6
+- Jellyfin Web: 10.11.6
+
 Compatibility may vary depending on the Jellyfin version,
 web browser, device and client application.
 
-Native Jellyfin applications may not support all
-custom CSS features.
+Custom CSS applies to Jellyfin Web and compatible
+web-based clients.
+
+Native Jellyfin applications may not support custom CSS.
+
+Compatibility with other Jellyfin versions is not guaranteed.
+
+Official Jellyfin CSS documentation:
+
+https://jellyfin.org/docs/general/clients/css-customization/
+
+---
+
+## Troubleshooting
+
+If Damify is not displayed correctly:
+
+- Check your internet connection.
+- Verify that the complete CSS code was inserted.
+- Make sure the @import statement is at the beginning.
+- Check that the Damisoft CSS server is accessible.
+- Remove conflicting third-party CSS themes.
+- Refresh your browser using CTRL + F5.
+- Clear your browser cache if necessary.
+- Check your personal Jellyfin display settings.
 
 ---
 
@@ -242,10 +381,14 @@ custom CSS features.
 To remove Damify:
 
 1. Open your Jellyfin administration Dashboard.
-2. Locate the Custom CSS field.
-3. Remove the Damify CSS code.
-4. Save your settings.
-5. Refresh your browser.
+2. Select Branding.
+3. Locate the Custom CSS Code field.
+4. Remove the Damify CSS code or restore your previous CSS.
+5. Save your settings.
+6. Refresh your browser.
+
+If you installed Damify in your personal display settings,
+remove the CSS code from that location instead.
 
 Your media files and Jellyfin libraries will remain unchanged.
 
@@ -256,7 +399,7 @@ Your media files and Jellyfin libraries will remain unchanged.
 Damify is an independent third-party CSS theme
 for Jellyfin.
 
-**Damify is not a streaming service.**
+**DAMIFY IS NOT A STREAMING SERVICE.**
 
 Damisoft Groupe does not provide:
 
@@ -265,6 +408,7 @@ Damisoft Groupe does not provide:
 - IPTV subscriptions or playlists through this theme
 - Music or music streaming services
 - Access to third-party media content
+- Media hosting or streaming accounts
 
 Damify only changes the visual appearance of an
 existing Jellyfin installation.
@@ -277,6 +421,9 @@ is illustrative and does not represent available content.
 
 Damify is not affiliated with, sponsored by or endorsed
 by the official Jellyfin project.
+
+Jellyfin and its associated trademarks belong to
+their respective owners.
 
 ---
 
@@ -305,7 +452,6 @@ efficiently and creatively.
 ### Official Websites
 
 - Damisoft Groupe: https://damisoft.ch
-- Damify: https://damisoft.ch/sdm_downloads/jellyfin/
 - GitHub: https://github.com/damisoft-ch
 - Jellyfin: https://jellyfin.org
 
@@ -320,5 +466,5 @@ efficiently and creatively.
   <br><br>
   Made with passion for technology.
   <br><br>
-  Copyright © 2027 Damisoft Groupe
+  <strong>Copyright © 2027 Damisoft Groupe</strong>
 </p>
